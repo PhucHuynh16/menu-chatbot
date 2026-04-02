@@ -1,0 +1,9 @@
+{
+  "menu": [
+    {"name": "Phở bò", "price": 55000},
+    {"name": "Phở gà", "price": 50000},
+    {"name": "Bún bò", "price": 60000},
+    {"name": "Cơm tấm", "price": 65000},
+    {"name": "Trà đá", "price": 10000}
+  ]
+}
