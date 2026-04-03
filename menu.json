@@ -1,9 +1,55 @@
 {
   "menu": [
-    {"name": "Phở bò", "price": 55000},
-    {"name": "Phở gà", "price": 50000},
-    {"name": "Bún bò", "price": 60000},
-    {"name": "Cơm tấm", "price": 65000},
-    {"name": "Trà đá", "price": 10000}
+    {
+      "category": "MÓN CHÍNH 🍜",
+      "items": [
+        {"name": "Phở bò tái / chín / nạm / gân", "price": 55000},
+        {"name": "Phở gà ta", "price": 50000},
+        {"name": "Bún bò Huế", "price": 60000},
+        {"name": "Cơm tấm sườn", "price": 65000},
+        {"name": "Cơm tấm sườn bì chả", "price": 75000},
+        {"name": "Cơm gà xối mỡ", "price": 60000},
+        {"name": "Mì xào bò / gà", "price": 55000},
+        {"name": "Bún thịt nướng", "price": 60000},
+        {"name": "Gỏi cuốn tôm thịt", "price": 30000},
+        {"name": "Nem nướng cuốn", "price": 35000}
+      ]
+    },
+    {
+      "category": "MÓN NƯỚC 🥤",
+      "items": [
+        {"name": "Trà đá", "price": 10000},
+        {"name": "Nước suối", "price": 10000},
+        {"name": "Trà chanh", "price": 15000},
+        {"name": "Coca", "price": 15000},
+        {"name": "Pepsi", "price": 15000},
+        {"name": "7Up", "price": 15000},
+        {"name": "Sting", "price": 15000},
+        {"name": "Red Bull", "price": 20000},
+        {"name": "Nước cam ép", "price": 25000},
+        {"name": "Nước dưa hấu", "price": 25000},
+        {"name": "Nước thơm", "price": 25000},
+        {"name": "Nước táo ép", "price": 30000},
+        {"name": "Sinh tố bơ", "price": 30000},
+        {"name": "Sinh tố dâu", "price": 30000},
+        {"name": "Sinh tố xoài", "price": 30000},
+        {"name": "Sinh tố mãng cầu", "price": 35000},
+        {"name": "Cà phê đen", "price": 20000},
+        {"name": "Cà phê sữa", "price": 25000},
+        {"name": "Bạc xỉu", "price": 30000},
+        {"name": "Trà nóng", "price": 15000}
+      ]
+    },
+    {
+      "category": "MÓN NHẸ / ĂN VẶT 🍲",
+      "items": [
+        {"name": "Cháo gà", "price": 45000},
+        {"name": "Hủ tiếu", "price": 50000},
+        {"name": "Bún riêu", "price": 50000},
+        {"name": "Bánh mì ốp la", "price": 25000},
+        {"name": "Xôi gà / xôi chả", "price": 40000},
+        {"name": "Khoai tây chiên", "price": 25000}
+      ]
+    }
   ]
 }
